@@ -34,19 +34,30 @@ By the end of this module, you will understand:
 
 ## 🚀 Getting Started
 
-1. Read through the theory sections
-2. Run the example code in each section
-3. Complete the exercises
-4. Check your solutions against the provided answers
+1. **Study the examples**: Run the example code in each section
+2. **Practice with exercises**: Work on the exercises in `exercises.py`
+3. **Get hints if needed**: Run `python solutions.py hints` for guidance
+4. **Check solutions**: Compare with complete solutions in `solutions.py`
+5. **Review comprehensive solutions**: See `solutions/02_magic_methods/comprehensive_solutions.py`
 
 ## 📁 Files in This Module
 
+### Example Files
 - `01_core_magic_methods.py` - Basic magic methods and object lifecycle
 - `02_context_managers.py` - Context managers and resource management
 - `03_attribute_access.py` - Dynamic attribute handling
 - `04_operator_overloading.py` - Custom operator behavior
-- `exercises.py` - Practice problems
-- `solutions.py` - Complete solutions to exercises
+
+### Exercise Files
+- `exercises.py` - Practice problems (imports from solutions directory)
+- `solutions.py` - Solutions reference (imports from solutions directory)
+
+### Solutions Directory
+Complete implementations and solutions are located in `solutions/02_magic_methods/`:
+- `exercises.py` - Original exercise definitions
+- `solutions.py` - Complete solutions to all exercises
+- `comprehensive_solutions.py` - All solutions combined
+- `README.md` - Solutions documentation
 
 ## ⚠️ Prerequisites
 
